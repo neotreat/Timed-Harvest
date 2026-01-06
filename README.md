@@ -31,7 +31,7 @@ A Minecraft Fabric mod that creates automatically resetting resource worlds with
 
 **Requirements:**
 - Minecraft 1.21.11
-- Fabric Loader 0.15.11+
+- Fabric Loader 0.18.4+
 - Fabric API 0.92.2+
 - Java 21
 
@@ -375,6 +375,6 @@ Operators see a powerful 6-row management interface. All critical actions (delet
 
 **Requirements:**
 - Minecraft 1.21.11
-- Fabric Loader 0.15.11+
+- Fabric Loader 0.18.4+
 - Fabric API 0.92.2+
 - Java 21
