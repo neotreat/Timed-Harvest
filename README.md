@@ -32,7 +32,7 @@ A Minecraft Fabric mod that creates automatically resetting resource worlds with
 **Requirements:**
 - Minecraft 1.21.11
 - Fabric Loader 0.18.4+
-- Fabric API 0.92.2+
+- Fabric API 0.139.5+
 - Java 21
 
 See the [Installation Guide](https://github.com/DGaberstein/Timed-Harvest/wiki/Installation) for step-by-step setup instructions.
@@ -376,5 +376,5 @@ Operators see a powerful 6-row management interface. All critical actions (delet
 **Requirements:**
 - Minecraft 1.21.11
 - Fabric Loader 0.18.4+
-- Fabric API 0.92.2+
+- Fabric API 0.139.5+
 - Java 21
