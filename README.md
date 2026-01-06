@@ -68,7 +68,7 @@ Timed Harvest uses a dedicated [GitHub Wiki](https://github.com/DGaberstein/Time
 - **Consistent Navigation**: Back buttons and navigation always return you to the correct previous screen (e.g., Resource Worlds GUI).
 
 - **Java 21 LTS**: Project now requires Java 21 for building and running.
-- **Modern Gradle**: Uses Gradle 8.8+ for full Java 21 support.
+- **Modern Gradle**: Uses Gradle 9.2+ for full Java 21 support.
 - **Enhanced GUIs**: World Selector and Admin Dashboard now have professional styling, permission-based features, and improved navigation.
 - **Create Command**: Fully customizable with world type, seed, border, and structures.
 - **Auto-Fix & Validation**: Automatic config validation and in-game troubleshooting help.

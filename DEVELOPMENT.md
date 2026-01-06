@@ -4,7 +4,7 @@
 
 ### Prerequisites
 - **Java 21 LTS** (JDK 21 required)
-- **Gradle 8.8+** (wrapper included)
+- **Gradle 9.2+** (wrapper included)
 - **Minecraft 1.21.11** with Fabric Loader
 - **Fabric API** mod
 
@@ -91,7 +91,7 @@ Output: `build/libs/timed-harvest-1.0.0.jar`
 ## 🆕 Recent Changes
 
 - **Java 21 LTS required**
-- **Gradle 8.8+**
+- **Gradle 9.2+**
 - **Modern GUIs**: World Selector and Admin Dashboard restyled
 - **Create Command**: Fully customizable (type, seed, border, structures)
 - **Auto-fix & validation**: Config auto-fix and in-game troubleshooting

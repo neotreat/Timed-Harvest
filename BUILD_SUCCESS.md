@@ -146,13 +146,13 @@ You've created a production-ready Minecraft Fabric mod using:
 - Java 17
 - Fabric Loader 0.18.4
 - Minecraft 1.21.11
-- Gradle 8.8
-- Fabric Loom 1.6.12
+- Gradle 9.2
+- Fabric Loom 1.14.7
 
 **Congratulations!** 🎊
 
 ---
 
 *Build Date: November 8, 2025*  
-*Build Tool: Gradle 8.8*  
+*Build Tool: Gradle 9.2*  
 *Status: ✅ SUCCESS*
