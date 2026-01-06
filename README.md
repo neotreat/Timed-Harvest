@@ -30,7 +30,7 @@ A Minecraft Fabric mod that creates automatically resetting resource worlds with
 ## 📝 Requirements & Installation
 
 **Requirements:**
-- Minecraft 1.20.1
+- Minecraft 1.21.11
 - Fabric Loader 0.15.11+
 - Fabric API 0.92.2+
 - Java 21
@@ -374,7 +374,7 @@ Operators see a powerful 6-row management interface. All critical actions (delet
 **Note**: This mod is server-side focused but works in single-player. Resource worlds are managed separately from your main world and will reset independently. Dimensions are created using Minecraft's datapack system for maximum compatibility.
 
 **Requirements:**
-- Minecraft 1.20.1
+- Minecraft 1.21.11
 - Fabric Loader 0.15.11+
 - Fabric API 0.92.2+
 - Java 21

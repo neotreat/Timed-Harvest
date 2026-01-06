@@ -5,7 +5,7 @@
 ### Prerequisites
 - **Java 21 LTS** (JDK 21 required)
 - **Gradle 8.8+** (wrapper included)
-- **Minecraft 1.20.1** with Fabric Loader
+- **Minecraft 1.21.11** with Fabric Loader
 - **Fabric API** mod
 
 ### Setup Development Environment

@@ -113,7 +113,7 @@ Set to 1 hour for testing, then change to 168 (weekly) for production!
 ### "Mod didn't load"
 - Check logs in `logs/latest.log`
 - Verify Fabric API is installed
-- Confirm Minecraft version is 1.20.1
+- Confirm Minecraft version is 1.21.11
 
 ### "Commands don't work"
 - Make sure you're OP: `/op YourName`
@@ -145,7 +145,7 @@ Your unified Timed Harvest mod is:
 You've created a production-ready Minecraft Fabric mod using:
 - Java 17
 - Fabric Loader 0.15.11
-- Minecraft 1.20.1
+- Minecraft 1.21.11
 - Gradle 8.8
 - Fabric Loom 1.6.12
 

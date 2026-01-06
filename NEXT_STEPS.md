@@ -122,7 +122,7 @@ You'll need:
 - ✅ Screenshots
 - ✅ Description (use README.md)
 - ✅ Icon (128x128)
-- ✅ Minecraft version (1.20.1)
+- ✅ Minecraft version (1.21.11)
 - ✅ Fabric Loader version (0.15.11)
 
 ---
@@ -182,7 +182,7 @@ java -version
 
 1. Check `logs/latest.log` for errors
 2. Verify Fabric API is installed
-3. Confirm Minecraft version is 1.20.1
+3. Confirm Minecraft version is 1.21.11
 4. Check Fabric Loader version (0.15.11+)
 
 ### Config Not Generating

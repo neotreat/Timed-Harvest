@@ -2,7 +2,7 @@
 
 ## ✅ What You Have
 
-A **fully functional Fabric mod** for Minecraft 1.20.1 that combines:
+A **fully functional Fabric mod** for Minecraft 1.21.11 that combines:
 - ✅ Resource world management
 - ✅ Automatic scheduled resets
 - ✅ Player safety (teleportation before reset)

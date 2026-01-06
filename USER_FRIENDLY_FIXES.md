@@ -267,4 +267,4 @@ Tip: Check server logs for detailed error messages
 
 **Status:** ✅ All features tested and working
 **Build:** ✅ Successful
-**Compatibility:** Minecraft 1.20.1, Java 21, Fabric
+**Compatibility:** Minecraft 1.21.11, Java 21, Fabric
